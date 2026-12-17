@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess World-Basics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Navigation Bar -->
+
+<nav id="navbar">
+
+    <img src="logo.png" alt="ChessWorld Logo" id="logo">
+
+    <ul id="navBtns">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="basics.html" aria-current="page">Chess Basics</a></li>
+        <li><a href="opening.html">Chess Opening</a></li>
+        <li><a href="players.html">Famous Players</a></li>
+    </ul>
+
+</nav>
+
+
+<!-- Page Heading -->
+
+<div class="page-banner">
+
+    <h1>Chess Basics</h1>
+
+    <p>
+        Learn the fundamentals of chess, understand the pieces,
+        and discover the basic rules of the game.
+    </p>
+
+</div>
+
+
+<!-- Introduction -->
+
+<section class="content-section">
+
+    <h2 class="section-title">What is Chess?</h2>
+
+    <p class="intro-text">
+        Chess is a strategic board game played between two players.
+        Each player starts with 16 pieces and tries to checkmate
+        the opponent's king. Chess requires planning, concentration,
+        and logical thinking.
+    </p>
+
+</section>
+
+
+<!-- Chess Pieces -->
+
+<section class="content-section">
+
+    <h2 class="section-title">The Six Chess Pieces</h2>
+
+    <div class="card-grid">
+
+        <div class="info-card">
+            <img src="images/king.png" alt="Chess King" class="piece-img">
+            <h3>The King</h3>
+            <p>
+                The most important piece. It moves one square
+                in any direction. The goal is to protect your king
+                and checkmate your opponent.
+            </p>
+        </div>
+
+
+        <div class="info-card">
+            <img src="images/queen.png" alt="Chess Queen" class="piece-img">
+            <h3>The Queen</h3>
+            <p>
+                The most powerful piece. It can move any number
+                of squares horizontally, vertically, or diagonally.
+            </p>
+        </div>
+
+
+        <div class="info-card">
+            <img src="images/rook.png" alt="Chess Rook"  class="piece-img">
+            <h3>The Rook</h3>
+            <p>
+                The rook moves any number of squares horizontally
+                or vertically.
+            </p>
+        </div>
+
+
+        <div class="info-card">
+            <img src="images/bishop.png" alt="Chess Bishop" class="piece-img">
+            <h3>The Bishop</h3>
+            <p>
+                The bishop moves diagonally across the board
+                and stays on the same color squares.
+            </p>
+        </div>
+
+
+        <div class="info-card">
+            <img src="images/knight.png" alt="Chess Knight" class="piece-img">
+            <h3>The Knight</h3>
+            <p>
+                The knight moves in an L-shape: two squares
+                in one direction and one square sideways.
+            </p>
+        </div>
+
+
+        <div class="info-card">
+            <img src="images/pawn.png" alt="Chess Pawn" class="piece-img">
+            <h3>The Pawn</h3>
+            <p>
+                The pawn normally moves one square forward
+                and captures diagonally. On its first move,
+                it can move two squares.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Important Rules -->
+
+<section class="content-section">
+
+    <h2 class="section-title">Important Chess Rules</h2>
+
+    <div class="card-grid">
+
+        <div class="info-card">
+            <h3>Check</h3>
+            <p>
+                A king is in check when it is under attack
+                by an opponent's piece.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <h3>Checkmate</h3>
+            <p>
+                Checkmate happens when a king is in check
+                and there is no legal way to escape.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <h3>Castling</h3>
+            <p>
+                A special move involving the king and rook
+                under specific conditions.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <h3>Stalemate</h3>
+            <p>
+                A draw that happens when a player has
+                no legal moves but their king is not in check.
+            </p>
+        </div>
+    </div>
+ </section>
+
+<!-- Chess Quiz -->
+
+<section class="content-section">
+
+    <h2 class="section-title">Test Your Chess Knowledge</h2>
+
+    <div class="info-card">
+
+        <h3 id="question">
+            Ready to test your chess knowledge?
+        </h3>
+
+        <p id="questionNumber"></p>
+
+        <div id="answers"></div>
+
+        <p id="quizResult"></p>
+
+        <button onclick="startQuiz()">
+            Start Quiz
+        </button>
+
+    </div>
+
+</section>
+<button id="backToTop" type="button" onclick="backToTop()" aria-label="Back to top">
+    Back to Top ↑
+</button>
+        <script src="script.js"></script>
+</body>
+</html>

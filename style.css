@@ -1,0 +1,677 @@
+/* ==============================
+GENERAL SETTINGS
+============================== */
+* {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+body {
+background-color: #101714;
+color: white;
+font-family: Arial, sans-serif;
+min-height: 100vh;
+}
+/* ==============================
+2. NAVIGATION BAR
+============================== */
+#navbar {
+min-height: 85px;
+background-color: #101714;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 35px;
+border-bottom: 1px solid #66502b;
+}
+#logo {
+height: 45px;
+border-radius: 10px;
+}
+#navBtns {
+display: flex;
+align-items: center;
+gap: 35px;
+font-weight: bold;
+font-size: 18px;
+}
+#navBtns li {
+list-style: none;
+}
+#navBtns a {
+color: #e8e2d5;
+text-decoration: none;
+transition: 0.3s;
+}
+#navBtns a:hover {
+color: #d5b56d;
+}
+#navBtns a[aria-current="page"] {
+color: #d5b56d;
+border-bottom: 2px solid #d5b56d;
+}
+/* ==============================
+3. HOMEPAGE HERO
+============================== */
+#hero {
+width: 100%;
+min-height: 650px;
+background: url("chess.jpg");
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+display: flex;
+justify-content: flex-start;
+align-items: center;
+padding-left: 60px;
+}
+#heroText {
+display: flex;
+flex-direction: column;
+margin-bottom: 100px;
+}
+#title {
+display: flex;
+gap: 15px;
+}
+#Chess {
+color: #d5b56d;
+font-size: 55px;
+font-weight: bold;
+}
+#world {
+color: white;
+font-size: 55px;
+font-weight: bold;
+}
+#info {
+color: white;
+font-size: 18px;
+margin-bottom: 10px;
+}
+/* ==============================
+4. GENERAL PAGE HEADINGS
+============================== */
+.page-banner {
+text-align: center;
+padding: 65px 20px 35px;
+}
+.page-banner h1 {
+color: #d5b56d;
+font-size: 40px;
+margin-bottom: 15px;
+}
+.page-banner p {
+color: #c4c4c4;
+font-size: 17px;
+line-height: 1.7;
+}
+/* ==============================
+5. CONTENT SECTIONS
+============================== */
+.content-section {
+max-width: 1150px;
+margin: 0 auto;
+padding: 30px 25px 60px;
+}
+.section-title {
+color: #d5b56d;
+font-size: 28px;
+text-align: center;
+margin-bottom: 30px;
+}
+/* ==============================
+6. INFORMATION CARDS
+============================== */
+.card-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+.info-card {
+background-color: #19231e;
+border: 1px solid #66502b;
+border-radius: 12px;
+padding: 25px;
+text-align: center;
+transition: 0.3s;
+}
+.info-card:hover {
+transform: translateY(-5px);
+border-color: #d5b56d;
+}
+.info-card img {
+width: 100%;
+height: 170px;
+object-fit: cover;
+border-radius: 8px;
+margin-bottom: 15px;
+}
+.info-card h3 {
+color: #d5b56d;
+font-size: 21px;
+margin-bottom: 12px;
+}
+.info-card p {
+color: #d0d0d0;
+font-size: 15px;
+line-height: 1.7;
+}
+/* ==============================
+7. FOOTER
+============================== */
+footer {
+background-color: #0a100d;
+text-align: center;
+padding: 25px;
+border-top: 1px solid #66502b;
+color: #bdbdbd;
+}
+/* ==============================
+8. MOBILE RESPONSIVENESS
+============================== */
+@media (max-width: 768px) {
+#navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 12px;
+}
+#logo {
+    height: 42px;
+}
+
+#navBtns {
+   width: 100%;
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+    gap: 15px 10px;
+    text-align: center;
+    font-size: 15px;
+}
+
+#hero {
+    background-position: center center;
+    min-height: 480px;
+    align-items: center;
+}
+
+#heroText {
+    margin-bottom: 0;
+}
+
+#Chess,
+#world {
+    font-size: 38px;
+}
+
+.page-banner h1 {
+    font-size: 32px;
+}
+
+.card-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+/* MOBILE NAVIGATION FIX */
+
+@media screen and (max-width: 480px) {
+
+#navbar #navBtns {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    gap: 15px 5px;
+    justify-items: center;
+    align-items: center;
+}
+
+#navbar #navBtns li {
+    width: 100%;
+    text-align: center;
+}
+
+#logo{
+      height: 38px;
+}
+
+#navBtns a{
+   display: block;
+   padding: 5px;
+}
+#hero {
+        min-height: calc(100vh - 150px);
+        background-size: cover;
+        background-position: center;
+        align-items: flex-start;
+        padding: 100px 20px 30px;
+    }
+    #heroText {
+        margin: 0;
+    }
+    #info {
+        font-size: 14px;
+    }
+    #Chess,
+    #world {
+        font-size: 32px;
+        font-weight: bold;
+    }
+#title{
+   gap: 8px;
+   flex-wrap: wrap;
+}
+
+.card-grid {
+    grid-template-columns: 1fr;
+}
+.page-banner {
+    padding: 45px 15px 25px;
+}
+.page-banner h1 {
+    font-size: 28px;
+}
+}
+
+/* ==============================
+CHESS OPENINGS PAGE
+============================== */
+
+.opening-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 25px;
+}
+
+.opening-symbol {
+font-size: 55px;
+color: #d5b56d;
+margin-bottom: 15px;
+}
+
+.opening-moves {
+background-color: #101714;
+color: #d5b56d;
+padding: 12px;
+border-radius: 8px;
+margin-top: 18px;
+font-size: 14px;
+line-height: 1.7;
+}
+
+.intro-text {
+color: #d0d0d0;
+font-size: 16px;
+line-height: 1.9;
+text-align: center;
+max-width: 850px;
+margin: 0 auto;
+}
+
+.opening-tips {
+max-width: 800px;
+margin: 0 auto;
+text-align: left;
+}
+
+.opening-tips h3 {
+margin-bottom: 20px;
+}
+
+.opening-tips p {
+margin-bottom: 15px;
+line-height: 1.8;
+}
+
+/* Mobile Design */
+
+@media (max-width: 768px) {
+
+.opening-grid {
+    grid-template-columns: 1fr;
+}
+}
+/* ==============================
+FAMOUS PLAYERS PAGE
+============================== */
+
+.players-grid {
+
+display: grid;
+
+grid-template-columns: repeat(2, 1fr);
+
+gap: 30px;
+}
+
+.player-card {
+
+background-color: #17231e;
+
+border-radius: 12px;
+
+overflow: hidden;
+
+border: 1px solid #35483e;
+
+transition: transform 0.3s;
+}
+
+.player-card:hover {
+
+transform: translateY(-5px);
+}
+
+.player-card img {
+
+width: 100%;
+
+height: 300px;
+
+object-fit: cover;
+object-position: center;
+
+display: block;
+}
+
+.player-info {
+
+padding: 20px;
+}
+
+.player-info h3 {
+
+color: #d5b56d;
+
+font-size: 23px;
+
+margin-bottom: 8px;
+}
+
+.player-info p {
+
+color: #d0d0d0;
+
+line-height: 1.7;
+
+margin-bottom: 12px;
+}
+
+.player-info .player-country {
+
+color: #d5b56d;
+
+font-weight: bold;
+}
+
+.player-info .player-achievement {
+
+background-color: #101714;
+
+padding: 12px;
+
+border-radius: 8px;
+
+color: #d5b56d;
+
+font-size: 14px;
+}
+
+/* MOBILE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+.players-grid {
+
+    grid-template-columns: 1fr;
+
+    gap: 22px;
+
+}
+
+.player-card img {
+
+    height: 260px;
+
+}
+
+.player-info h3 {
+
+    font-size: 21px;
+
+}
+}
+/* FIX CHESS PIECE IMAGES */
+
+.info-card img.piece-img {
+width: 100%;
+height: 190px;
+max-height: none;
+
+object-fit: contain;
+object-position: center center;
+
+display: block;
+padding: 10px;
+box-sizing: border-box;
+
+background: transparent;
+}
+/* HOME PAGE ADDITIONS */
+
+/* Hero Description */
+
+.hero-description {
+    color: white;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 550px;
+    margin-top: 20px;
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #FFD166;
+    color: #0F172A;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #FFB703;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    background-color: transparent;
+    border: 2px solid #FFD166;
+    color: white;
+}
+
+.secondary-btn:hover {
+    background-color: #FFD166;
+    color: #0F172A;
+}
+
+/* Welcome Section */
+
+.welcome-section {
+    text-align: center;
+    padding: 65px 10%;
+    background-color: #0F2925;
+}
+
+.welcome-section h2,
+.explore-section h2 {
+    color: #FFD166;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.welcome-section p {
+    color: white;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Explore Cards */
+
+.explore-section {
+    text-align: center;
+    padding: 60px 8%;
+    background-color: #102F2A;
+}
+
+.home-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.home-card {
+    background-color: #193D37;
+    border: 1px solid #B99A56;
+    border-radius: 12px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+.home-card:hover {
+    transform: translateY(-7px);
+    border-color: #FFD166;
+}
+
+.card-icon {
+    font-size: 45px;
+    color: #FFD166;
+    margin-bottom: 15px;
+}
+
+.home-card h3 {
+    color: #FFD166;
+    margin-bottom: 15px;
+}
+
+.home-card p {
+    color: white;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.home-card a {
+    color: #FFD166;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-card a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+
+.home-footer {
+    text-align: center;
+    padding: 22px;
+    background-color: #0B1F1C;
+    color: white;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .home-card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .welcome-section,
+    .explore-section {
+        padding: 40px 6%;
+    }
+
+}
+
+/* JAVASCRIPT FEATURES */
+
+button,
+.answer-btn {
+    background-color: #d5b56d;
+    color: #101714;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    margin: 8px 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover,
+.answer-btn:hover {
+    background-color: #b99a56;
+    transform: translateY(-2px);
+}
+
+#factText {
+    color: white;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+#question {
+    color: #d5b56d;
+    margin-bottom: 20px;
+}
+
+#questionNumber {
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+#quizResult {
+    color: #d5b56d;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#answers {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+#backToTop {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+    margin: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}

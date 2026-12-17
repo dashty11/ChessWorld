@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess World - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <img src="logo.png" alt="Chess World Logo" id="logo">
+
+        <ul id="navBtns">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="basics.html">Chess Basics</a></li>
+            <li><a href="opening.html">Chess Opening</a></li>
+            <li><a href="players.html">Famous Players</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div id="heroText">
+
+            <p id="info">WELCOME TO THE </p>
+
+            <div id="title">
+                <p id="Chess">Chess</p>
+                <p id="world">World</p>
+            </div>
+
+            <p class="hero-description">
+                Discover the fascinating world of chess.
+                Learn its rules, explore famous openings,
+                and meet the greatest players in history.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="basics.html" class="hero-btn">Learn Chess</a>
+                <a href="players.html" class="hero-btn secondary-btn">Meet Champions</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+
+        <h2>Welcome to Chess World</h2>
+
+        <p>
+            Chess is more than just a board game. It is a combination
+            of strategy, creativity, patience, and logical thinking.
+            Whether you are a beginner or an experienced player,
+            there is always something new to discover.
+        </p>
+
+    </section>
+
+<!-- Random Chess Facts -->
+
+<section class="content-section">
+
+    <h2 class="section-title">Did You Know?</h2>
+
+    <div class="info-card">
+
+        <p id="factText">
+            Click the button to discover an interesting chess fact!
+        </p>
+
+        <button onclick="showChessFact()">
+            Show Another Fact
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- Explore Section -->
+    <section class="explore-section">
+
+        <h2>Explore the Chess World</h2>
+
+        <div class="home-card-grid">
+
+            <div class="home-card">
+                <div class="card-icon">♟</div>
+
+                <h3>Chess Basics</h3>
+
+                <p>
+                    Learn about the six chess pieces, their movements,
+                    and the fundamental rules of the game.
+                </p>
+
+                <a href="basics.html">Explore Basics →</a>
+            </div>
+
+            <div class="home-card">
+                <div class="card-icon">♞</div>
+
+                <h3>Chess Openings</h3>
+
+                <p>
+                    Discover popular chess openings and understand
+                    the strategies behind the first moves.
+                </p>
+
+                <a href="opening.html">Explore Openings →</a>
+            </div>
+
+            <div class="home-card">
+                <div class="card-icon">♛</div>
+
+                <h3>Famous Players</h3>
+
+                <p>
+                    Meet legendary chess champions and discover
+                    their achievements and contributions to chess.
+                </p>
+
+                <a href="players.html">Meet Champions →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="home-footer">
+        <p>Chess World © 2026 | Explore. Learn. Improve.</p>
+    </footer>
+ 
+    <button id="backToTop" type="button" onclick="backToTop()" aria-label="Back to top">
+    Back to Top ↑
+</button>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
